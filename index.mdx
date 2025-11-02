@@ -1,97 +1,114 @@
 ---
-title: "Introduction"
-description: "Welcome to the new home for your documentation"
+title: "DayCopilot API Documentation"
+description: "Build powerful productivity applications with DayCopilot's AI-powered task and event management API"
 ---
 
-## Setting up
+## Welcome to DayCopilot
 
-Get your documentation site up and running in minutes.
+DayCopilot is an AI-powered productivity platform that automatically extracts tasks and events from emails, providing intelligent email processing and calendar management through a comprehensive REST API.
 
 <Card
-  title="Start here"
+  title="Quick Start"
   icon="rocket"
   href="/quickstart"
   horizontal
 >
-  Follow our three step quickstart guide.
+  Make your first API call in under 5 minutes
 </Card>
 
-## Make it yours
+## Core Capabilities
 
-Design a docs site that looks great and empowers your users.
+Build productivity applications with our powerful API endpoints:
 
-<Columns cols={2}>
+<CardGroup cols={2}>
   <Card
-    title="Edit locally"
-    icon="pen-to-square"
-    href="/development"
+    title="Tasks API"
+    icon="list-check"
+    href="/api-reference/tasks/list"
   >
-    Edit your docs locally and preview them in real time.
+    Create, manage, and organize tasks with draft/publish workflows and assignments
   </Card>
   <Card
-    title="Customize your site"
-    icon="palette"
-    href="/essentials/settings"
+    title="Events API"
+    icon="calendar-days"
+    href="/api-reference/events/list"
   >
-    Customize the design and colors of your site to match your brand.
-  </Card>
-    <Card
-    title="Set up navigation"
-    icon="map"
-    href="/essentials/navigation"
-  >
-    Organize your docs to help users find what they need and succeed with your product.
+    Manage calendar events with attendees, comments, and full CRUD operations
   </Card>
   <Card
-    title="API documentation"
-    icon="terminal"
+    title="Contexts API"
+    icon="folder-tree"
+    href="/api-reference/contexts/list"
+  >
+    Organize tasks and events into shared contexts with collaboration features
+  </Card>
+  <Card
+    title="OAuth 2.0"
+    icon="key"
+    href="/authentication"
+  >
+    Secure authentication with JWT tokens and OAuth 2.0 support
+  </Card>
+</CardGroup>
+
+## Key Features
+
+<AccordionGroup>
+  <Accordion title="AI-Powered Email Processing">
+    Automatically extract tasks and events from forwarded emails using advanced AI models. DayCopilot intelligently parses email content to create actionable items.
+  </Accordion>
+  <Accordion title="Draft/Publish Workflow">
+    Built-in versioning system allows you to work on drafts before publishing changes. Perfect for collaborative workflows and change review processes.
+  </Accordion>
+  <Accordion title="Access Control">
+    All data access is automatically scoped to authenticated users via access control policies. Users can only access their own data and items shared with them.
+  </Accordion>
+  <Accordion title="Real-time Collaboration">
+    Add comments, assign tasks, manage attendees, and share contexts with team members. Full support for collaborative productivity workflows.
+  </Accordion>
+</AccordionGroup>
+
+## Get Started
+
+<CardGroup cols={3}>
+  <Card
+    title="Authentication"
+    icon="shield"
+    href="/authentication"
+  >
+    Learn how to authenticate API requests with JWT tokens
+  </Card>
+  <Card
+    title="Core Concepts"
+    icon="book"
+    href="/concepts/architecture"
+  >
+    Understand the architecture and key concepts
+  </Card>
+  <Card
+    title="API Reference"
+    icon="code"
     href="/api-reference/introduction"
   >
-    Auto-generate API documentation from OpenAPI specifications.
+    Explore all available endpoints and try them out
   </Card>
-</Columns>
+</CardGroup>
 
-## Create beautiful pages
+## Developer Resources
 
-Everything you need to create world-class documentation.
-
-<Columns cols={2}>
+<CardGroup cols={2}>
   <Card
-    title="Write with MDX"
-    icon="pen-fancy"
-    href="/essentials/markdown"
+    title="First API Call"
+    icon="terminal"
+    href="/guides/first-api-call"
   >
-    Use MDX to style your docs pages.
+    Step-by-step guide to making your first request
   </Card>
   <Card
-    title="Code samples"
-    icon="code"
-    href="/essentials/code"
+    title="Rate Limits"
+    icon="gauge"
+    href="/rate-limits"
   >
-    Add sample code to demonstrate how to use your product.
+    Understand API rate limits and best practices
   </Card>
-  <Card
-    title="Images"
-    icon="image"
-    href="/essentials/images"
-  >
-    Display images and other media.
-  </Card>
-  <Card
-    title="Reusable snippets"
-    icon="recycle"
-    href="/essentials/reusable-snippets"
-  >
-    Write once and reuse across your docs.
-  </Card>
-</Columns>
-
-## Need inspiration?
-
-<Card
-  title="See complete examples"
-  icon="stars"
-  href="https://mintlify.com/customers"
->
-  Browse our showcase of exceptional documentation sites.
-</Card>
+</CardGroup>
